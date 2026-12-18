@@ -1,0 +1,29 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "runtime": "v24.22.1",
+  "viewport_css": [
+    1440,
+    900
+  ],
+  "screenshot_pixels": [
+    2880,
+    1800
+  ],
+  "checks": [
+    "desktop displays verified candidate",
+    "evidence KPIs",
+    "eight semantic matrix rows",
+    "four matrix profiles",
+    "baseline failed cells",
+    "fixed passing cells",
+    "cell announces baseline and fixed states",
+    "actual quote delta",
+    "actual mobile geometry delta",
+    "desktop viewport without horizontal page overflow",
+    "mobile viewport without horizontal page overflow",
+    "wide matrix remains focusable and horizontally scrollable on mobile",
+    "no external requests",
+    "no JavaScript errors",
+    "high-resolution report"
+  ]
+}

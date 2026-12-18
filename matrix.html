@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Checkout release QA | Lark Supply</title>
+  <link rel="stylesheet" href="matrix.css">
+  <script src="evidence/result.js" defer></script>
+  <script src="matrix.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap header-bar">
+      <span class="brand"><span aria-hidden="true" class="badge-icon">↗</span>Lark Supply</span>
+      <span class="fictional">Fictional checkout</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="heading" aria-labelledby="title">
+      <div><p class="eyebrow">Browser regression report</p><h1 id="title">Checkout release QA</h1>
+      <p>Desktop and mobile checks for keyboard recovery, checkout totals, and role boundaries.</p></div>
+      <span id="verdict" class="verdict">Reading test results</span>
+    </section>
+    <p id="error" role="alert" hidden></p>
+    <section id="metrics" class="metrics" aria-label="Release summary"></section>
+    <div class="panels">
+      <section class="panel matrix" aria-labelledby="matrix-title">
+        <div class="panel-head">
+          <div><h2 id="matrix-title">Release matrix</h2><p>Each cell shows the seeded baseline and the fixed candidate.</p></div>
+        </div>
+        <div class="matrix-scroll" role="region" aria-label="Release checks by viewport and theme" tabindex="0">
+          <table id="table">
+            <thead id="matrix-header"></thead>
+            <tbody id="matrix-rows"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel defects" aria-labelledby="defects-title">
+        <div class="panel-head"><div><h2 id="defects-title">What changed</h2><p>Observed values from the recorded browser run.</p></div></div>
+        <div id="changes" class="changes"></div>
+      </section>
+    </div>
+    <footer><span id="runtime"></span><a href="evidence/result.json">Inspect test evidence</a></footer>
+  </main>
+</body>
+</html>

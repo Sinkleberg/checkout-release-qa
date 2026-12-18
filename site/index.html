@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lark Supply | Sample checkout</title>
+  <link rel="stylesheet" href="screen.css">
+  <script src="screen.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to checkout</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">↗</span> Lark Supply</div>
+      <div class="tools">
+        <label>Preview role<select id="actor"><option value="harbor">Harbor shopper</option><option value="ridge">Ridge shopper</option><option value="dispatch">Dispatch staff</option></select></label>
+        <label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <p class="fixture">Fictional checkout · No payment collected</p>
+    <section id="shopper" hidden>
+      <div class="page-head">
+        <div><h1>Checkout</h1><p>Choose a depot and confirm your sample order.</p></div>
+        <span class="stage">Order details</span>
+      </div>
+      <div class="layout">
+        <form id="checkout" class="panel contact" novalidate>
+          <h2>Recipient details</h2>
+          <p class="form-note">Use fictional input and an example.test address.</p>
+          <p id="form-message" class="form-message" role="alert" hidden></p>
+          <div class="field">
+            <label for="name">Recipient</label>
+            <input id="name" name="name" maxlength="100" autocomplete="off" required>
+            <span id="name-error" class="field-error" hidden></span>
+          </div>
+          <div class="field">
+            <label for="email">Sample email</label>
+            <input id="email" name="email" type="email" autocomplete="off" required>
+            <span id="email-error" class="field-error" hidden></span>
+          </div>
+          <div class="field">
+            <label for="depot">Depot</label>
+            <select id="depot" name="depot" required><option value="">Choose a depot</option></select>
+            <span id="depot-error" class="field-error" hidden></span>
+          </div>
+        </form>
+        <section class="panel summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order summary</h2>
+          <ul id="cart" class="cart"></ul>
+          <fieldset class="fulfillment">
+            <legend>Fulfillment</legend>
+            <label><input type="radio" name="method" value="pickup" form="checkout" checked> Depot pickup <span>Free</span></label>
+            <label><input type="radio" name="method" value="delivery" form="checkout"> Local delivery <span>$7.50</span></label>
+          </fieldset>
+          <dl class="amounts">
+            <div><dt>Subtotal</dt><dd id="subtotal"></dd></div>
+            <div><dt>Fulfillment</dt><dd id="fee"></dd></div>
+            <div class="total"><dt>Total</dt><dd id="total" aria-live="polite"></dd></div>
+          </dl>
+          <div class="submit-row"><button id="place" type="submit" form="checkout">Place sample order</button></div>
+          <p id="receipt" class="receipt" role="status" hidden></p>
+        </section>
+      </div>
+    </section>
+    <section id="dispatch" hidden>
+      <div class="page-head"><div><h1>Dispatch queue</h1><p>Review fictional orders and mark them ready.</p></div></div>
+      <div id="queue" class="panel queue"></div>
+      <p id="dispatch-status" role="status"></p>
+    </section>
+    <p id="site-error" role="alert" hidden></p>
+  </main>
+</body>
+</html>
