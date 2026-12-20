@@ -1,5 +1,7 @@
 # Checkout release QA
 
+![Fictional checkout audit showing 32 passing release checks and an invalid email field receiving keyboard focus.](evidence/cover.png)
+
 [Open the offline release matrix](matrix.html) · [View the 2880×1800 screenshot](evidence/release-matrix.png) · [Inspect the measured test results](evidence/result.json)
 
 This Playwright demo tests a fictional wholesale checkout and dispatch queue. The same checks ran on the seeded baseline and fixed candidate at desktop 1440×900 and mobile-emulated 390×844, in light and dark. Chromium reproduced **14 of 32 baseline check failures**. The fixed candidate passed **32 of 32 checks** across the four setups.
